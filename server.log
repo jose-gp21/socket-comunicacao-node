@@ -1,0 +1,25 @@
+[2025-10-20T22:52:52.385Z] Servidor iniciado na porta 5000
+[2025-10-20T22:56:03.775Z] Servidor iniciado na porta 5000
+[2025-10-20T22:56:11.825Z] Cliente conectado: ::ffff:127.0.0.1:33108
+[2025-10-20T22:56:18.266Z] Cliente conectado: ::ffff:127.0.0.1:49824
+[2025-10-20T22:56:34.560Z] Comando recebido de ::ffff:127.0.0.1:33108: time
+[2025-10-20T22:56:34.617Z] Resposta para ::ffff:127.0.0.1:33108: Hora atual: 19:56:34
+[2025-10-20T22:56:40.809Z] Comando recebido de ::ffff:127.0.0.1:49824: status
+[2025-10-20T22:56:40.810Z] Resposta para ::ffff:127.0.0.1:49824: Servidor ativo e aguardando conexões
+[2025-10-20T22:56:48.003Z] Comando recebido de ::ffff:127.0.0.1:33108: echo teste
+[2025-10-20T22:56:48.003Z] Resposta para ::ffff:127.0.0.1:33108: teste
+[2025-10-20T22:56:54.803Z] Comando recebido de ::ffff:127.0.0.1:49824: status
+[2025-10-20T22:56:54.804Z] Resposta para ::ffff:127.0.0.1:49824: Servidor ativo e aguardando conexões
+[2025-10-20T22:57:01.853Z] Comando recebido de ::ffff:127.0.0.1:49824: time
+[2025-10-20T22:57:01.853Z] Resposta para ::ffff:127.0.0.1:49824: Hora atual: 19:57:01
+[2025-10-20T23:03:11.158Z] Cliente conectado: ::ffff:127.0.0.1:42952
+[2025-10-20T23:03:13.019Z] Cliente conectado: ::ffff:127.0.0.1:33392
+[2025-10-20T23:04:18.611Z] Comando recebido de ::ffff:127.0.0.1:33392: time
+[2025-10-20T23:04:18.611Z] Resposta para ::ffff:127.0.0.1:33392: Hora atual: 20:04:18
+[2025-10-20T23:04:21.571Z] Comando recebido de ::ffff:127.0.0.1:42952: time
+[2025-10-20T23:04:21.571Z] Resposta para ::ffff:127.0.0.1:42952: Hora atual: 20:04:21
+[2025-10-20T23:04:49.475Z] Cliente conectado: ::ffff:127.0.0.1:52018
+[2025-10-20T23:05:01.006Z] Comando recebido de ::ffff:127.0.0.1:52018: echo teste
+[2025-10-20T23:05:01.006Z] Resposta para ::ffff:127.0.0.1:52018: teste
+[2025-10-20T23:26:30.529Z] Cliente desconectado: ::ffff:127.0.0.1:33108
+[2025-10-20T23:27:30.876Z] Servidor iniciado na porta 3001
